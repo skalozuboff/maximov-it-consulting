@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111b29">
+  <meta name="description" content="Mini-DRP от MAX-CIO — независимая проверка восстановления одной базы 1С. Контрольный тест, замеры RTO и RPO, план действий и бесплатный шаблон.">
+  <link rel="canonical" href="https://max-cio.ru/mini-drp.html">
+  <title>Mini-DRP — проверка аварийного восстановления 1С | MAX-CIO</title>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114642472', 'ym');
+
+    ym(114642472, 'init', {ssr:true, webvisor:true, clickmap:true, referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #1a293b; background: #f5f6f4; font: 16px/1.65 system-ui, sans-serif; }
+    .wrap { max-width: 880px; margin: auto; padding: 0 24px; }
+    header, .hero { background: #111b29; color: #fff; }
+    header { padding: 18px 0; border-bottom: 1px solid #ffffff36; }
+    a { color: inherit; text-underline-offset: .2em; }
+    .hero { padding: clamp(42px, 8vw, 88px) 0; }
+    h1 { margin: 0 0 20px; font-size: clamp(32px, 6vw, 56px); line-height: 1.12; }
+    h2 { margin: 0 0 14px; font-size: clamp(24px, 4vw, 32px); line-height: 1.2; }
+    p { margin: 0 0 16px; }
+    section:not(.hero) { padding: 36px 0; border-bottom: 1px solid #dce2e8; }
+    ul { padding-left: 1.4em; }
+    li + li { margin-top: 8px; }
+    .button { display: inline-block; padding: 10px 18px; border: 1px solid #d4b68b; text-decoration: none; }
+    .button:hover { background: #d4b68b; color: #111b29; }
+    .primary { background: #d4b68b; color: #111b29; }
+    .primary:hover { background: #e3c9a5; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 16px; }
+    .plans article { padding: 20px; background: #fff; border-top: 3px solid #111b29; }
+    .plans h3 { margin: 0 0 8px; line-height: 1.3; }
+    .plans p:last-child { margin-bottom: 0; }
+    .price { font-size: 24px; font-weight: 700; }
+    .note { margin-top: 16px; }
+    footer { padding: 20px 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap"><a href="/">MAX-CIO · Андрей Максимов</a></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Если завтра перестанет работать 1С, когда ваш бизнес сможет продолжить работу?</h1>
+        <p>Mini-DRP — независимая проверка готовности к аварийному восстановлению 1С. На отдельном стенде проверим, сколько времени займёт восстановление одной базы, какие данные удастся вернуть и сможет ли команда выполнять ключевые операции.</p>
+        <div class="actions">
+          <a class="button primary" href="/#contact">Оставить заявку на Mini-DRP</a>
+          <a class="button" href="#prices">Посмотреть тарифы</a>
+        </div>
+      </div>
+    </section>
+    <div class="wrap">
+      <section>
+        <h2>Как проходит проверка</h2>
+        <ol>
+          <li><strong>Согласуем сценарий.</strong> Выберем одну информационную базу, критичные операции, допустимый простой и допустимую потерю данных. Определим, кто восстанавливает базу и кто принимает результат со стороны бизнеса.</li>
+          <li><strong>Проверим, всё ли доступно при сбое.</strong> Уточним, где взять резервную копию, какие нужны доступы и лицензии 1С, есть ли резервные PIN-коды активации и сможет ли ответственный получить их при недоступности основной площадки.</li>
+          <li><strong>Проведём контрольное восстановление.</strong> Развернём копию на отдельном стенде с отключёнными боевыми обменами. Бизнес проверит согласованные операции, например проведение заказа и формирование отчёта, и подтвердит результат.</li>
+          <li><strong>Сверим результат с целями RTO и RPO.</strong> Зафиксируем время от начала сценария до приёмки операций и разрыв между началом сценария и точкой восстановленных данных. Отметим пройденные проверки и выявленные блокеры.</li>
+        </ol>
+      </section>
+      <section>
+        <h2>Что получает руководитель</h2>
+        <ul>
+          <li>Протокол контрольного восстановления с фактическим временем, разрывом данных и результатами приёмки операций.</li>
+          <li>План восстановления одной базы с порядком действий, ответственными и условиями приёмки.</li>
+          <li>Перечень рисков и приоритетных действий с ответственными и согласованными сроками.</li>
+        </ul>
+        <p>В базовом Mini-DRP проверяем одну базу по согласованному сценарию. Все технические работы согласуем с ИТ-командой клиента и проводим без вмешательства в продуктивную среду. Дополнительные базы, интеграции и переключение пользователей согласуются отдельно.</p>
+      </section>
+      <section id="prices">
+        <h2>Тарифы и границы работ</h2>
+        <div class="plans">
+          <article>
+            <h3>Экспресс-проверка</h3>
+            <p class="price">от 19 900 ₽</p>
+            <p>Интервью и разбор копий, доступов и лицензий для одной базы. Краткий список рисков. Контрольное восстановление в тариф не входит.</p>
+          </article>
+          <article>
+            <h3>Mini-DRP</h3>
+            <p class="price">от 49 000 ₽</p>
+            <p>Одна база и один согласованный сценарий. Контрольное восстановление на отдельном стенде, замеры RTO и RPO, приёмка, план и перечень рисков.</p>
+          </article>
+          <article>
+            <h3>Комплексная проверка</h3>
+            <p class="price">от 99 000 ₽</p>
+            <p>Несколько баз, сценариев или интеграций. Состав и глубину проверок согласуем после обсуждения зависимостей.</p>
+          </article>
+          <article>
+            <h3>Повторная проверка</h3>
+            <p class="price">от 29 000 ₽</p>
+            <p>Повторный тест одной базы по ранее согласованному сценарию после устранения замечаний. Обновим замеры и статус рисков.</p>
+          </article>
+        </div>
+        <p class="note">Это стартовые цены. Итоговую стоимость и сроки согласуем до начала работ с учётом числа баз, готовности стенда и состава проверяемых зависимостей.</p>
+      </section>
+      <section>
+        <h2>Бесплатный шаблон Mini-DRP</h2>
+        <p>Заполните план восстановления, распределите роли и зафиксируйте результаты теста. В шаблоне есть контрольный вопрос о доступности резервных PIN-кодов при аварии и вымышленный пример заполнения.</p>
+        <a class="button" href="/mini-drp-template.docx" download="Мини-DRP_восстановление_1С.docx">Скачать шаблон в Word (.docx)</a>
+      </section>
+      <section>
+        <h2>Обсудим восстановление вашей 1С</h2>
+        <p>В форме укажите «Mini-DRP», какую базу и какие операции нужно восстановить. Пароли и PIN-коды в заявку не включайте.</p>
+        <a class="button primary" href="/#contact">Перейти к форме заявки</a>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">MAX-CIO · Независимый ИТ-консалтинг</div>
+  </footer>
+</body>
+</html>
