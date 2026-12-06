@@ -28,8 +28,11 @@ function doPost(e) {
     if (cache.get(throttleKey)) return resultPage(false, "Подождите 30 секунд перед следующей отправкой.", nonce);
     cache.put(throttleKey, "1", 30);
 
+    const subject = data.inquiryType === "mini-drp-1c" ? "Mini-DRP: проверка восстановления 1С"
+      : data.inquiryType === "mini-drp-pack" ? "Mini-DRP: заказ комплекта шаблонов"
+      : "Новая заявка с сайта max-cio.ru";
     const message = [
-      "Новая заявка с сайта max-cio.ru", "",
+      subject, "",
       "Компания / отрасль: " + company,
       "Контакт для ответа: " + contact, "", "Задача:",
       task
@@ -49,7 +52,7 @@ function doPost(e) {
     } catch (err) { console.error("Telegram delivery error: " + err.message); }
 
     try {
-      GmailApp.sendEmail(CONFIG.email, "Новая заявка с сайта max-cio.ru", message, {name:"max-cio.ru"});
+      GmailApp.sendEmail(CONFIG.email, subject, message, {name:"max-cio.ru"});
       emailSent = true;
     } catch (err) { console.error("Email delivery error: " + err.message); }
 
