@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111b29">
+  <meta name="description" content="Реальный управленческий кейс MAX-CIO: два месяца до окончания договора, отказ системы охлаждения и три месяца восстановления ИТ-инфраструктуры.">
+  <link rel="canonical" href="https://max-cio.ru/case-datacenter.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="На улице +16 °C. В серверной +76 °C. Цена экономии на ИТ">
+  <meta property="og:description" content="Реальный управленческий кейс MAX-CIO: два месяца до окончания договора, отказ системы охлаждения и три месяца восстановления ИТ-инфраструктуры.">
+  <meta property="og:url" content="https://max-cio.ru/case-datacenter.html">
+  <meta property="og:site_name" content="MAX-CIO">
+  <title>На улице +16 °C. В серверной +76 °C. Цена экономии на ИТ | MAX-CIO</title>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114642472', 'ym');
+
+    ym(114642472, 'init', {ssr:true, webvisor:true, clickmap:true, referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #1a293b; background: #f5f6f4; font: 16px/1.65 system-ui, sans-serif; }
+    .wrap { max-width: 880px; margin: auto; padding: 0 24px; }
+    header, .hero { background: #111b29; color: #fff; }
+    header { padding: 18px 0; border-bottom: 1px solid #ffffff36; }
+    a { color: inherit; text-underline-offset: .2em; }
+    .hero { padding: clamp(42px, 8vw, 88px) 0; }
+    h1 { margin: 0 0 20px; font-size: clamp(32px, 6vw, 56px); line-height: 1.12; }
+    h2 { margin: 0 0 14px; font-size: clamp(24px, 4vw, 32px); line-height: 1.2; }
+    p { margin: 0 0 16px; }
+    section:not(.hero) { padding: 36px 0; border-bottom: 1px solid #dce2e8; }
+    ul { padding-left: 1.4em; }
+    li + li { margin-top: 8px; }
+    .button { display: inline-block; padding: 10px 18px; border: 1px solid #d4b68b; text-decoration: none; }
+    .button:hover { background: #d4b68b; color: #111b29; }
+    footer { padding: 20px 0; }
+      .numbers { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; margin: 30px 0 0; }
+    .numbers div { border-top: 1px solid #ffffff50; padding: 14px 0; color: #c7d2de; font-size: 13px; }
+    .numbers strong { display: block; color: #fff; font-size: clamp(24px, 4vw, 36px); line-height: 1.2; margin-bottom: 5px; }
+    .takeaway { border-left: 3px solid #b18b58; padding-left: 18px; font-size: 19px; font-weight: 650; }
+    .note { color: #647285; font-size: 13px; }
+    @media (max-width: 500px) { .numbers { grid-template-columns: 1fr; gap: 0; } }
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><a href="/">MAX-CIO · Андрей Максимов</a> · <a href="/#cases">Кейсы</a></div></header>
+  <main>
+    <section class="hero"><div class="wrap">
+      <p>Практика MAX-CIO · Управление рисками</p>
+      <h1>На улице +16 °C.<br>В серверной +76 °C.</h1>
+      <p>История о том, как откладывание расхода на два месяца обернулось тремя месяцами восстановления ИТ-инфраструктуры.</p>
+      <div class="numbers" aria-label="Ключевые факты">
+        <div><strong>+76 °C</strong>Температура в помещении</div>
+        <div><strong>2 месяца</strong>Остаток договора</div>
+        <div><strong>3 месяца</strong>Восстановление инфраструктуры</div>
+      </div>
+    </div></section>
+    <div class="wrap">
+      <section><h2>Исходная ситуация</h2><p>Когда я пришёл руководить ИТ в одной компании, её серверное оборудование размещалось не в специализированном центре обработки данных, а в коммутационном помещении оператора связи. Это позволяло экономить на размещении, но условия эксплуатации вызывали серьёзные вопросы. Кондиционеры не обслуживались три года.</p></section>
+      <section><h2>Решение, которое отложили</h2><p>Ещё до аварии я оценил ситуацию и предложил срочно перенести инфраструктуру на подходящую площадку. Руководство решило дождаться окончания договора: оставалось всего два месяца. Я официально зафиксировал свою позицию и предупредил о риске.</p></section>
+      <section><h2>Что произошло</h2><p>В мае 2021 года, когда на улице потеплело до +16 °C, система охлаждения отказала при запуске. Температура в помещении достигла +76 °C. Около половины инфраструктуры вышло из строя. Следующие три месяца я занимался её восстановлением, в том числе собственными руками.</p><p class="takeaway">Два месяца ожидания окончания договора. Три месяца восстановления.</p></section>
+      <section><h2>Управленческий вывод</h2><p>Экономию оценили по стоимости текущего договора, а риск для бизнеса не получил сопоставимого веса. ИТ-директору важно не только назвать техническую проблему, но и перевести её в последствия для бизнеса: возможный простой, стоимость замены оборудования, время восстановления и зависимость от ключевых специалистов.</p><p>В подобных ситуациях я рекомендую руководству сравнить стоимость досрочного переезда со стоимостью возможной аварии, определить допустимый риск и зафиксировать, кто принимает решение и к какому сроку оно должно быть исполнено.</p></section>
+      <section><h2>А что с вашей инфраструктурой?</h2><p>Если ваши критичные системы работают на площадке с непонятными гарантиями или риски откладываются до следующего бюджета, независимая оценка поможет определить, какие решения нельзя откладывать, а где экономия действительно оправданна.</p><a class="button" href="/#contact">Обсудить ИТ-риски</a></section>
+      <p class="note" style="margin-top:20px">Кейс основан на личном управленческом опыте. Название компании и площадки не раскрываются.</p>
+    </div>
+  </main>
+  <footer><div class="wrap">MAX-CIO · Независимый ИТ-консалтинг</div></footer>
+</body>
+</html>
